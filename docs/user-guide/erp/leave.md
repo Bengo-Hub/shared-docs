@@ -181,6 +181,8 @@ beyond leave: the overnight absence check never marks anyone absent on a holiday
 them, hours worked on one earn the holiday rate when overtime is paid through payroll, leave
 counted in working days skips them, and they come off staff working capacity in project planning.
 
+![Public holidays](assets/hrm-leave-holidays.png)
+
 As the platform owner I keep the national calendar itself under **Platform → Platform Holidays**:
 the same list without the Observed switch, where a holiday is added, edited or deleted for every
 company at once. A holiday gazetted at short notice, such as a national day of mourning, goes in

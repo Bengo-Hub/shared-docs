@@ -105,7 +105,8 @@ sequenceDiagram
     <figure><img class="crop-tall" src="../../docs/user-guide/erp/assets/hrm-leave-requests.png" alt=""><figcaption>Leave requests with an approvals queue</figcaption></figure>
     <figure><img class="crop-tall" src="../../docs/user-guide/erp/assets/hrm-leave-balances.png" alt=""><figcaption>Entitled, used and remaining days</figcaption></figure>
   </div>
-  <p>Staff apply from their phone, or HR applies for them. Approved days come off the balance, the employee is notified either way, and a day on approved leave is never marked absent or deducted in payroll. Every request, decision and cancellation is kept in the leave log.</p>
+  <p>Staff apply from their phone, or HR applies for them, for whole days or a morning or afternoon. A pending request can still be changed, and the days are counted again. Approved days come off the balance, the employee is notified either way, and a day on approved leave is never marked absent or deducted in payroll. Every request, decision and cancellation is kept in the leave log.</p>
+  <p>Every company starts with the standard Kenyan leave types and the national public holidays, kept by Codevertex. Change a leave type's days for your company or switch off a holiday you do not observe, and go back to the standard at any time.</p>
   <h3>One approval engine for the whole ERP</h3>
   <p>Describe once per module who signs off and in what order: the line manager, the department head, anyone holding a role, or a named person. Every request in that module then follows those steps.</p>
   <table>
@@ -132,6 +133,7 @@ sequenceDiagram
     <div class="box"><h4>Paid through Treasury</h4><p>Disbursing posts the payroll journal to your books and pays net pay by M-Pesa, Airtel Money or bank. A double click never pays twice.</p></div>
   </div>
   <div class="note">Processing, approving and disbursing are separate permissions, so the person who runs payroll does not have to be the person who pays it. A disbursed month can be reversed while none of its payouts has been made.</div>
+  <p>Payroll follows the law as it stands. Deductions stay within the Employment Act limit of two-thirds of wages, with statutory deductions, HELB and court orders taken first; a loan repayment the limit cannot cover waits for next month instead of taking net pay to zero. Gratuity, per diem, non-cash benefits and pension relief are taxed by the current Income Tax Act rules, and you choose which levies each earning counts towards. A salary change can be set to start in a later month.</p>
   <div class="mermaid short">
 flowchart LR
   A[Attendance, overtime<br/>and piece output] --> B[Preview]
@@ -184,6 +186,7 @@ flowchart LR
     <tr><td class="k">NITA</td><td>The training levy per employee</td><td>NITA portal</td></tr>
     <tr><td class="k">Bank net pay</td><td>Net pay grouped by bank</td><td>Your bank</td></tr>
     <tr><td class="k">Muster roll and variance</td><td>The full payroll, and this month against last month</td><td>Review before you pay</td></tr>
+    <tr><td class="k">Remittance schedules</td><td>What each employee had deducted for HELB, a SACCO, a union, a pension scheme or a court order, with their member number</td><td>Sent with each payment</td></tr>
   </table>
   <div class="pair">
     <figure><img class="crop-tall" src="../../docs/user-guide/erp/assets/reports-p10.png" alt=""><figcaption>P10 employer return in the iTax layout</figcaption></figure>

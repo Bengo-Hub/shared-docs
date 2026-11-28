@@ -104,6 +104,8 @@ keep what applied to them. Codevertex keeps the national defaults, and your comp
 own for an earning on **Settings → Payroll → Levy bases**. A change you set for a later month can
 be cancelled there with **Cancel** before that month starts; a change already in force stays.
 
+![Levy bases](assets/settings-payroll-levies.png)
+
 ### Loans
 
 **Settings → Payroll → Loans** lists the loan products you offer staff: name, interest rate, maximum
@@ -127,9 +129,12 @@ What the limits leave unrecovered stays on the loan, advance or purchase balance
 later months. The payslip and the run summary show it as **deferred**, so the employee and HR can
 see why less was taken. Net pay never goes below zero.
 
-The limits are two-thirds and one half by default, as the Act sets them. A company can set its own
-limits, and can add its own deductions to the list that is always taken in full (for example a
-second court order).
+The limits are two-thirds and one half by default, as the Act sets them. On **Settings → Payroll →
+Deduction limits** a company can set its own limits (a decimal such as 0.5 or a ratio such as 2/3)
+and choose which of its deductions are always taken in full. **Use platform defaults** goes back to
+the Act's values.
+
+![Deduction limits](assets/settings-payroll-limits.png)
 
 ### Formulas: versioned statutory rates
 

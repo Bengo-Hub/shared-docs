@@ -44,6 +44,7 @@ flowchart LR
 | Bank Net Pay | net pay grouped by bank | year, month, department | your bank | each pay day |
 | Muster Roll | the full payroll with every pay component | year, month, department, region | your records | each pay month |
 | Variance | this month against last month | year, month | review before you pay | each pay month |
+| Remittances (HELB, SACCO, union dues, pension, court order) | what each employee had deducted for one body, with their member or account number | year, month, department | the body the deduction is paid to | each pay month, by the body's own deadline |
 
 Due dates are set by each authority and can change. The dates above are the current ones.
 
@@ -164,3 +165,19 @@ category: current period, previous period, the difference in KES and in percent,
 went up or down. Run it before you approve a month to catch an unexpected change.
 
 ![Payroll Variance](assets/reports-variance.png)
+
+## Remittance schedules
+
+**Reports → Payroll Reports** has a remittance schedule for each body a deduction is paid to: **HELB
+Remittance**, **SACCO Remittance**, **Union Dues Remittance**, **Pension Remittance** and **Court
+Order Remittance**. Each one lists, for the month, every employee the deduction was taken from: name,
+staff number, ID number, KRA PIN, their member or account number with that body, and the amount, with
+the total to remit. Send the export with the payment.
+
+The schedule shows only what was actually deducted. When net pay or the deduction limits left part
+of a deduction unrecovered (see [Payroll](payroll.md#deduction-limits)), that part was not withheld,
+so it is not on the schedule. The member or account number comes from the employee's assignment of
+the deduction, on their profile under **Earnings and deductions**; fill it in there so it prints.
+
+A HELB borrower's employer, once HELB has notified it, must deduct the repayment and remit it to HELB
+by the deadline HELB sets.
