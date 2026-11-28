@@ -38,6 +38,7 @@ flowchart LR
 | P10A Annual Return | the year's PAYE and statutory totals per employee | year, department | KRA iTax | after the tax year, by the end of February |
 | Withholding Tax | tax withheld per payee | year, month or date range | KRA iTax | every month |
 | NSSF | employee and employer NSSF | year, month, department | NSSF employer portal | every month, by the 9th of the next month |
+| NSSF Portal Upload | the bulk upload file: pay per employee, NSSF works out the tiers (export as CSV) | year, month, department | NSSF employer portal | every month, by the 9th of the next month |
 | NHIF (SHA) | SHIF contributions | year, month, department | SHA employer portal | every month, by the 9th of the next month (Social Health Insurance Regulations, 2024); late payment adds 2% a month |
 | Housing Levy | employee and employer levy | year, month, department | KRA iTax | every month, by the 9th working day after the month ends (Affordable Housing Act, 2024) |
 | NITA | the training levy per employee | year, month, department | NITA portal | every month |
