@@ -172,9 +172,12 @@ only to staff whose HR region is that county). Pick a year at the top to see tha
 
 Kenya's national holidays come with the ERP as **Platform default** rows, following the Public
 Holidays Act (Cap. 110): New Year's Day, Good Friday, Easter Monday, Labour Day, Madaraka Day,
-Mazingira Day, Mashujaa Day, Jamhuri Day, Christmas and Boxing Day. When one falls on a Sunday the
-next Monday is the holiday, marked "(observed)". Idd-ul-Fitr and other days declared in the Kenya
-Gazette are added once declared. A company that works on one of them turns off its **Observed**
+Mazingira Day, Mashujaa Day, Jamhuri Day, Christmas and Boxing Day. The list is worked out from the
+Act's rules for the whole of this year and next year, and the next year is added as each new year
+comes, so it never runs out. Good Friday and Easter Monday follow Easter. When one falls on a Sunday
+the next day that is not already a holiday takes its place, marked "(observed)". Idd-ul-Fitr and
+other days declared in the Kenya Gazette are added once declared; an Idd day added here also dates
+the Idd greeting that Codevertex Notifications sends customers, so the date is entered only once. A company that works on one of them turns off its **Observed**
 switch, and turns it on again to restore it; platform holidays cannot be edited or deleted. The
 company's own holidays (a county day, a company day) are added, edited and deleted here. Holidays matter
 beyond leave: the overnight absence check never marks anyone absent on a holiday that applies to
