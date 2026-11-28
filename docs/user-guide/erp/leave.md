@@ -178,7 +178,10 @@ comes, so it never runs out. Good Friday and Easter Monday follow Easter. When o
 the next day that is not already a holiday takes its place, marked "(observed)". Idd-ul-Fitr and
 other days declared in the Kenya Gazette are added once declared; an Idd day added here also dates
 the Idd greeting that Codevertex Notifications sends customers, so the date is entered only once. A company that works on one of them turns off its **Observed**
-switch, and turns it on again to restore it; platform holidays cannot be edited or deleted. The
+switch and picks **this date only** or **every year**; every year also covers the years added
+later, and the row shows "Every year". Turning any of its dates on again restores it. A holiday
+added by hand, such as a day of mourning, is switched off for its own date. Platform holidays cannot
+be edited or deleted. The
 company's own holidays (a county day, a company day) are added, edited and deleted here. Holidays matter
 beyond leave: the overnight absence check never marks anyone absent on a holiday that applies to
 them, hours worked on one earn the holiday rate when overtime is paid through payroll, leave
