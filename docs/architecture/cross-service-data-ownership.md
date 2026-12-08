@@ -107,6 +107,12 @@ All services must use the generic `outlet_id` to refer to physical/logical locat
 **Owns** (single source of truth for all customer relationship data):
 - **Lead** — potential customers/recruits captured via ads, funnels, chat, manual entry
 - **Contact** — known customers/partners with full profile, lifecycle stage, account link
+- **Person** (7 December 2026): a customer's identity (name, email, phone) stored once across every tenant. Uniqueness is platform-wide on the normalised email and the E.164 phone. Each tenant's Contact is that tenant's link to the person (`person_id`, one link per tenant and person), and its id stays the `crm_contact_id` other services hold. The link keeps what belongs to the tenant: marketing consent, tags, lifecycle, totals, notes. Rules:
+  - **Linking.** A customer who appears at another tenant is linked, never copied.
+  - **Conflicts.** When the phone and email belong to different people, the contact links by phone and is flagged (`metadata.identity_conflict`) for a merge decision.
+  - **Edits.** A tenant can fill in a missing detail, but never changes an existing email or phone on the shared person: that needs the customer's confirmation, and a tenant's edit relinks its own contact instead.
+  - **Privacy.** A tenant never sees which other tenants link to a person. Erasure at one tenant removes only that link.
+  - **Rollout.** Phase 1 links new contacts. Existing duplicates are merged only after a dry-run report and the owner's approval.
 - **Deal / Opportunity** — sales pipeline records with value, stage, probability, close date
 - **Pipeline / PipelineStage** — tenant-configurable sales pipeline with ordered stages
 - **Account** — company/organization-level records linked to contacts
