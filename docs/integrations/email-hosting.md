@@ -19,7 +19,7 @@ mailbox via standard IMAP/SMTP.
 | Standard | KES 150 / user / month | 15 GB | 30 | 50 MB | ✓ | — | — |
 | Professional | KES 320 / user / month | 30 GB | Unlimited | 100 MB | ✓ | ✓ | ✓ |
 
-Paying for a year costs 20% less on all three plans; contact us to be invoiced yearly. Every plan includes a custom domain,
+Paying for a year costs 20% less on all three plans. Choose "Pay yearly" when you buy. Every plan includes a custom domain,
 platform-managed MFA/identity via Codevertex SSO, mail forwarding, and migration assistance from
 Standard upward.
 
