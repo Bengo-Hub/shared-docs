@@ -1,7 +1,7 @@
 # Email Hosting
 
 Codevertex runs its own hosted email platform (Stalwart Mail Server under the hood) — custom-domain
-mailboxes, webmail, IMAP/SMTP, and calendar/contacts on the higher tiers — sold per mailbox, per
+mailboxes, webmail, IMAP/SMTP, and calendar/contacts — sold per mailbox, per
 month, the same way Zoho Mail or Google Workspace license seats.
 
 ## Who this is for
@@ -15,11 +15,11 @@ mailbox via standard IMAP/SMTP.
 
 | Plan | Price | Storage | Aliases | Max attachment | Calendar & Contacts | Shared mailboxes | Priority support |
 |---|---|---|---|---|---|---|---|
-| Lite | KES 120 / user / month | 2 GB | 5 | 25 MB | — | — | — |
-| Standard | KES 280 / user / month | 5 GB | 20 | 50 MB | ✓ | — | — |
-| Professional | KES 420 / user / month | 15 GB | Unlimited | 100 MB | ✓ | ✓ | ✓ |
+| Lite | KES 90 / user / month | 5 GB | 10 | 25 MB | ✓ | — | — |
+| Standard | KES 150 / user / month | 15 GB | 30 | 50 MB | ✓ | — | — |
+| Professional | KES 320 / user / month | 30 GB | Unlimited | 100 MB | ✓ | ✓ | ✓ |
 
-Paying annually gets a 20% discount on all three plans. Every plan includes a custom domain,
+Paying for a year costs 20% less on all three plans; contact us to be invoiced yearly. Every plan includes a custom domain,
 platform-managed MFA/identity via Codevertex SSO, mail forwarding, and migration assistance from
 Standard upward.
 
