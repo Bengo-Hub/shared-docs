@@ -15,9 +15,9 @@ mailbox via standard IMAP/SMTP.
 
 | Plan | Price | Storage | Aliases | Max attachment | Calendar & Contacts | Shared mailboxes | Priority support |
 |---|---|---|---|---|---|---|---|
-| Lite | KES 90 / user / month | 5 GB | 10 | 25 MB | ✓ | — | — |
-| Standard | KES 150 / user / month | 15 GB | 30 | 50 MB | ✓ | — | — |
-| Professional | KES 320 / user / month | 30 GB | Unlimited | 100 MB | ✓ | ✓ | ✓ |
+| Lite | KES 120 / user / month | 5 GB | 10 | 25 MB | ✓ | — | — |
+| Standard | KES 200 / user / month | 15 GB | 30 | 50 MB | ✓ | — | — |
+| Professional | KES 420 / user / month | 30 GB | Unlimited | 100 MB | ✓ | ✓ | ✓ |
 
 Paying for a year costs 20% less on all three plans. Choose "Pay yearly" when you buy. Every plan includes a custom domain,
 platform-managed MFA/identity via Codevertex SSO, mail forwarding, and migration assistance from
